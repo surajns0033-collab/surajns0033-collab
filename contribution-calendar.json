@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T11:08:50.578214+00:00",
+  "generated_at": "2026-12-13T02:56:53.041982+00:00",
   "source": "GitHub public contribution calendar",
-  "duration_ms": 25840,
+  "duration_ms": 26410,
   "step_ms": 190,
   "smooth_samples_per_step": 4,
   "central_collision": {
@@ -9,7 +9,7 @@
       26,
       3
     ],
-    "frame": 35
+    "frame": 34
   },
   "snake_initial_length": 3,
   "snake_final_length": 10,
@@ -32,51 +32,51 @@
       "length": 6
     },
     {
-      "frame": 60,
+      "frame": 58,
       "length": 7
     },
     {
-      "frame": 75,
+      "frame": 65,
       "length": 8
     },
     {
-      "frame": 76,
-      "length": 9
-    },
-    {
-      "frame": 77,
-      "length": 6
-    },
-    {
-      "frame": 84,
-      "length": 7
-    },
-    {
-      "frame": 102,
-      "length": 8
-    },
-    {
-      "frame": 108,
+      "frame": 70,
       "length": 5
     },
     {
-      "frame": 120,
+      "frame": 80,
       "length": 6
     },
     {
-      "frame": 121,
+      "frame": 82,
       "length": 7
     },
     {
-      "frame": 122,
+      "frame": 88,
       "length": 8
     },
     {
-      "frame": 123,
+      "frame": 98,
+      "length": 5
+    },
+    {
+      "frame": 116,
+      "length": 6
+    },
+    {
+      "frame": 117,
+      "length": 7
+    },
+    {
+      "frame": 118,
+      "length": 8
+    },
+    {
+      "frame": 119,
       "length": 9
     },
     {
-      "frame": 124,
+      "frame": 120,
       "length": 10
     }
   ],
@@ -129,27 +129,47 @@
     {
       "date": "2026-10-09",
       "actor": "snake",
-      "frame": 60
+      "frame": 58
     },
     {
       "date": "2026-10-15",
       "actor": "snake",
-      "frame": 75
-    },
-    {
-      "date": "2026-10-22",
-      "actor": "snake",
-      "frame": 76
+      "frame": 65
     },
     {
       "date": "2026-10-14",
       "actor": "snake",
-      "frame": 84
+      "frame": 80
+    },
+    {
+      "date": "2026-10-22",
+      "actor": "snake",
+      "frame": 82
     },
     {
       "date": "2026-10-31",
       "actor": "snake",
-      "frame": 102
+      "frame": 88
+    },
+    {
+      "date": "2026-11-28",
+      "actor": "snake",
+      "frame": 116
+    },
+    {
+      "date": "2026-11-27",
+      "actor": "snake",
+      "frame": 117
+    },
+    {
+      "date": "2026-11-26",
+      "actor": "snake",
+      "frame": 118
+    },
+    {
+      "date": "2026-11-25",
+      "actor": "snake",
+      "frame": 119
     },
     {
       "date": "2026-11-18",
@@ -157,69 +177,49 @@
       "frame": 120
     },
     {
-      "date": "2026-11-25",
-      "actor": "snake",
-      "frame": 121
-    },
-    {
-      "date": "2026-11-26",
-      "actor": "snake",
-      "frame": 122
-    },
-    {
-      "date": "2026-11-27",
-      "actor": "snake",
-      "frame": 123
-    },
-    {
-      "date": "2026-11-28",
-      "actor": "snake",
-      "frame": 124
-    },
-    {
       "date": "2026-06-21",
       "actor": "pacman",
-      "frame": 44
+      "frame": 42
     },
     {
       "date": "2026-07-19",
       "actor": "pacman",
-      "frame": 48
-    },
-    {
-      "date": "2026-09-28",
-      "actor": "pacman",
-      "frame": 64
-    },
-    {
-      "date": "2026-10-12",
-      "actor": "pacman",
-      "frame": 76
-    },
-    {
-      "date": "2026-09-14",
-      "actor": "pacman",
-      "frame": 82
+      "frame": 46
     },
     {
       "date": "2026-09-01",
       "actor": "pacman",
-      "frame": 85
+      "frame": 57
     },
     {
       "date": "2026-08-31",
       "actor": "pacman",
-      "frame": 99
+      "frame": 58
     },
     {
       "date": "2026-09-07",
       "actor": "pacman",
-      "frame": 100
+      "frame": 59
+    },
+    {
+      "date": "2026-09-14",
+      "actor": "pacman",
+      "frame": 60
+    },
+    {
+      "date": "2026-09-28",
+      "actor": "pacman",
+      "frame": 62
+    },
+    {
+      "date": "2026-10-12",
+      "actor": "pacman",
+      "frame": 64
     },
     {
       "date": "2026-11-17",
       "actor": "pacman",
-      "frame": 117
+      "frame": 95
     }
   ],
   "collisions": [
@@ -230,89 +230,65 @@
         26,
         3
       ],
-      "frame": 35,
-      "date": "2026-06-10"
+      "frame": 34,
+      "date": "2026-06-17"
     },
     {
       "actor": "snake",
       "kind": "hurdle",
+      "cell": [
+        41,
+        4
+      ],
+      "frame": 60,
+      "length_before": 7,
+      "length_after": 7,
+      "date": "2026-10-01"
+    },
+    {
+      "actor": "snake",
+      "kind": "bomb",
       "cell": [
         39,
         5
       ],
-      "frame": 66,
-      "length_before": 7,
-      "length_after": 7,
-      "date": "2026-09-11"
+      "frame": 70,
+      "length_before": 8,
+      "length_after": 5,
+      "date": "2026-09-18"
     },
     {
       "actor": "snake",
-      "kind": "bomb",
+      "kind": "hurdle",
       "cell": [
         46,
         4
       ],
-      "frame": 77,
-      "length_before": 9,
-      "length_after": 6,
-      "date": "2026-10-29"
-    },
-    {
-      "actor": "snake",
-      "kind": "hurdle",
-      "cell": [
-        39,
-        3
-      ],
-      "frame": 91,
+      "frame": 84,
       "length_before": 7,
       "length_after": 7,
-      "date": "2026-09-09"
+      "date": "2026-11-05"
     },
     {
       "actor": "snake",
       "kind": "bomb",
       "cell": [
-        43,
-        3
+        36,
+        5
       ],
-      "frame": 108,
+      "frame": 98,
       "length_before": 8,
       "length_after": 5,
-      "date": "2026-10-07"
+      "date": "2026-08-28"
     },
     {
       "actor": "pacman",
       "kind": "hurdle",
       "cell": [
-        43,
-        1
-      ],
-      "frame": 60,
-      "length_before": 3,
-      "length_after": 3,
-      "date": "2026-10-05"
-    },
-    {
-      "actor": "pacman",
-      "kind": "bomb",
-      "cell": [
-        45,
-        1
-      ],
-      "frame": 69,
-      "length_before": 3,
-      "length_after": 3,
-      "date": "2026-10-19"
-    },
-    {
-      "actor": "pacman",
-      "kind": "hurdle",
-      "cell": [
-        32,
+        31,
         2
       ],
-      "frame": 91,
+      "frame": 48,
       "length_before": 3,
       "length_after": 3,
       "date": "2026-07-21"
@@ -321,44 +297,40 @@
       "actor": "pacman",
       "kind": "bomb",
       "cell": [
-        41,
-        2
+        45,
+        1
       ],
-      "frame": 103,
+      "frame": 66,
       "length_before": 3,
       "length_after": 3,
-      "date": "2026-09-22"
+      "date": "2026-10-26"
+    },
+    {
+      "actor": "pacman",
+      "kind": "hurdle",
+      "cell": [
+        35,
+        1
+      ],
+      "frame": 80,
+      "length_before": 3,
+      "length_after": 3,
+      "date": "2026-08-17"
+    },
+    {
+      "actor": "pacman",
+      "kind": "bomb",
+      "cell": [
+        24,
+        1
+      ],
+      "frame": 122,
+      "length_before": 3,
+      "length_after": 3,
+      "date": "2026-06-01"
     }
   ],
   "cells": [
-    {
-      "date": "2025-12-07",
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0
@@ -1813,6 +1785,10 @@
     },
     {
       "date": "2026-12-12",
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
       "level": 0
     }
   ]
